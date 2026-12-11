@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="14.4.0">
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\dto\ApiError.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\dto\CreateTaskRequest.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\dto\UpdateTaskPriorityRequest.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\dto\UpdateTaskStatusRequest.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\exception\InvalidTaskDataException.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\exception\InvalidTaskPriorityException.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\exception\TaskNotFoundException.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\logging\JulLoggingDemo.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\logging\RequestCorrelationFilter.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\model\Task.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\model\TaskPriority.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\model\TaskStatus.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\service\TaskPriorityParser.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\service\TaskService.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\TaskManagerApplication.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\web\ApiExceptionHandler.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\web\JsonUtf8ResponseAdvice.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\web\TaskController.java">
+</file>
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\resources\application.properties">
+</file>
+</checkstyle>

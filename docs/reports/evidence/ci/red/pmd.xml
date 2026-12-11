@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pmd xmlns="http://pmd.sourceforge.net/report/2.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pmd.sourceforge.net/report/2.0.0 https://pmd.github.io/schema/report_2_0_0.xsd" version="7.17.0" timestamp="2026-12-11T20:30:31.152">
+<file name="D:\a\task-manager-quality-lab\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\service\TaskService.java">
+<violation beginline="42" endline="42" begincolumn="9" endcolumn="15" rule="SystemPrintln" ruleset="Best Practices" package="by.edu.example.taskmanager.service" class="TaskService" method="create" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.17.0/pmd_rules_java_bestpractices.html#systemprintln" priority="2">
+Usage of System.out/err
+</violation>
+</file>
+</pmd>

@@ -340,21 +340,34 @@ Workflow `.github/workflows/quality.yml`:
 
 ### 7.1. Успешный запуск
 
-- Run: {{GREEN_RUN_URL}}
-- Статус: {{GREEN_RUN_STATUS}}
-- Артефакт: `java-quality-reports` (Checkstyle, PMD, SpotBugs, Surefire, Failsafe, JaCoCo).
+- Run: <https://github.com/denislinkevich11-netizen/task-manager-quality-lab/actions/runs/48868973859>
+- Коммит: `a5fa138` («fix: repair string comparison, blank validation, priority parsing and logging defects»)
+- Статус: **Success**, длительность 1 м 30 с.
+- Артефакт: `java-quality-reports` (532 KB) — Checkstyle, PMD, SpotBugs, Surefire,
+  Failsafe, JaCoCo. Скриншот: `docs/reports/evidence/screenshots/green-run.png`.
+
+Дополнительный зелёный прогон на коммите `ece95d8` (документация):
+<https://github.com/denislinkevich11-netizen/task-manager-quality-lab/actions/runs/48869265289>.
 
 ### 7.2. Отрицательный сценарий
 
-В ветке `feature/negative-gate-test` в `TaskService` временно возвращён
-`System.out.println("debug")`. Ожидаемый результат — падение quality gate на шаге
-статического анализа (PMD `SystemPrintln`), артефакт с отчётом всё равно загружается.
+В ветке `feature/negative-gate-test` в `TaskService` временно добавлен
+`System.out.println("debug: negative quality gate scenario")`. Ожидаемый результат —
+падение quality gate на шаге статического анализа, артефакт с отчётом всё равно
+загружается.
 
-- Run: {{RED_RUN_URL}}
-- Статус: {{RED_RUN_STATUS}}
-- Причина: {{RED_RUN_REASON}}
+- Run: <https://github.com/denislinkevich11-netizen/task-manager-quality-lab/actions/runs/48869296148>
+- Коммит: `c7cf1b8` («test: negative quality gate scenario with System.out.println»)
+- Статус: **Failure**, шаг «Run unit tests, integration tests and quality gate»;
+  шаг «Upload quality and test reports» завершился успешно.
+- Причина: `PMD Failure: TaskService:42 Rule:SystemPrintln Priority:2 Usage of System.out/err`;
+  `PMD 7.17.0 has found 1 violation`.
+- Артефакт: `java-quality-reports` (530 KB), внутри `pmd.xml` содержит нарушение
+  `SystemPrintln` (строка 42). Скриншот: `docs/reports/evidence/screenshots/red-run.png`.
 
-После демонстрации дефект удалён; ветка возвращена в состояние, проходящее gate.
+После демонстрации дефект удалён коммитом `de4aa53`; повторный запуск ветки завершился
+успешно: <https://github.com/denislinkevich11-netizen/task-manager-quality-lab/actions/runs/48869701307>
+(**Success**). Скриншот: `docs/reports/evidence/screenshots/branch-green-run.png`.
 
 ---
 
@@ -378,7 +391,7 @@ Workflow `.github/workflows/quality.yml`:
 | Путь к файлу журнала | `logs/task-manager.log` |
 | Параметры ротации и имя архива | 10 KB, 14 периодов, 200 MB; `logs-lab/archive/task-manager.2026-12-11.N.log.gz` |
 | X-Request-Id (пример) | `demo-req-400`, `demo-req-create`, `d5931f02` |
-| Ссылка на GitHub Actions Run / статус | {{GREEN_RUN_URL}} / {{GREEN_RUN_STATUS}} |
+| Ссылка на GitHub Actions Run / статус | <https://github.com/denislinkevich11-netizen/task-manager-quality-lab/actions/runs/48868973859> / Success |
 | Выводы по сравнению JUL и SLF4J + Logback | JUL встроен и прост, но менее гибок; SLF4J отделяет фасад от реализации, Logback даёт appenders, MDC и гибкую ротацию |
 | Подпись / комментарий преподавателя | ____________________ |
 
@@ -445,7 +458,21 @@ Workflow `.github/workflows/quality.yml`:
 
 ---
 
-## 11. Использованные источники
+## 11. Чек-лист самопроверки
+
+- [x] `mvn -B -ntp -Pquality-gate clean verify` завершается со статусом `BUILD SUCCESS`.
+- [x] В `config/checkstyle/checkstyle.xml` и `config/pmd/ruleset.xml` правила не удалены
+      и не ослаблены.
+- [x] В основном коде нет пустых `catch` и вызовов `System.out.println`.
+- [x] `GET /api/tasks?priority=URGENT` возвращает HTTP 400, `getCause()` не равен `null`.
+- [x] В журнале есть записи с `requestId`, в каталоге ротации создан `.gz`-архив.
+- [x] В GitHub Actions есть зелёный и красный прогоны, артефакт `java-quality-reports`
+      загружен в обоих случаях.
+- [x] Протокол выполнения заполнен (раздел 8).
+
+---
+
+## 12. Использованные источники
 
 1. Методическое пособие «Статический анализ и улучшение качества Java-кода:
    исключения и логирование», 2026.
