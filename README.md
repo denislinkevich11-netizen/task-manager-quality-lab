@@ -1,80 +1,86 @@
-# Лабораторная работа: качество Java-кода, исключения и логирование
+# Task Manager: статический анализ, исключения и логирование
 
-Проект основан на учебном Task Manager из предыдущей лабораторной работы: Java 21, Spring Boot 3.5.16, Maven, REST API `/api/tasks`, модель `Task`, приоритеты `LOW/NORMAL/HIGH`, JUnit 5 и интеграционные тесты.
+Учебный проект лабораторной работы по качеству Java-кода. Исходная версия Task Manager
+(Java 21, Spring Boot 3.5.16, Maven, REST API `/api/tasks`) прошла через статический анализ
+Checkstyle, PMD и SpotBugs, исправление дефектов, переработку исключений, настройку
+SLF4J + Logback и CI quality gate в GitHub Actions.
 
-## Состав комплекта
-
-- `01-student-starter/` — рабочая учебная копия с заранее внесёнными дефектами. Она предназначена для первичного анализа и исправления.
-- `02-teacher-solution/` — эталонная версия после исправления. В ней настроены PMD, Checkstyle, SpotBugs, SLF4J + Logback, обработка исключений и GitHub Actions quality gate.
-- `Лабораторная_работа_Качество_Java_Исключения_Логирование.docx` — подробное пособие для преподавателя и студентов.
+Автор: Денис Линкевич.
 
 ## Требования
 
 - Windows 10/11;
-- JDK 21 (проверка: `java -version`);
-- Apache Maven 3.8.9+ (в исходной учебной среде использовался Maven 3.10.0; проверка: `mvn -version`);
-- Git — для этапа CI; учётная запись GitHub — для удалённого запуска Workflow.
+- JDK 21 (`java -version` должен показывать 21);
+- Apache Maven 3.8.9+ (`mvn -version` должен показывать Java 21);
+- Git.
 
-## Начать работу студенту
-
-1. Скопируйте папку `01-student-starter` в отдельный рабочий каталог, например `G:\Idea_Work\IPPRPO_01\task-manager-quality-lab`.
-2. Откройте PowerShell в корне скопированного проекта.
-3. Выполните `mvn -B -ntp clean test` и зафиксируйте поведение тестов до исправления.
-4. Получите отчёты статического анализа:
+Если в системе установлено несколько JDK, перед сборкой проверьте:
 
 ```powershell
-mvn -B -ntp -DskipTests clean compile checkstyle:checkstyle pmd:pmd spotbugs:spotbugs
+$env:JAVA_HOME = 'C:\path\to\jdk-21'
+$env:Path = "$env:JAVA_HOME\bin;$env:Path"
+java -version
+mvn -version
 ```
 
-5. Изучите результаты в `target/`: `checkstyle-result.xml`, `pmd.xml`, `spotbugsXml.xml`, а также HTML-отчёты `reports/checkstyle.html` и `reports/pmd.html`. Цель `compile` обязательна: SpotBugs анализирует скомпилированный байт-код.
-6. Исправьте дефекты и реализуйте требования пособия.
-7. Запустите строгую проверку:
+## Сборка и проверки
 
 ```powershell
-mvn -B -ntp -Pquality-gate clean verify
-```
-
-## Проверка эталонного решения
-
-Выполните команды из каталога `02-teacher-solution`:
-
-```powershell
+# Модульные и интеграционные тесты
 mvn -B -ntp clean verify
+
+# Полный quality gate: тесты + Checkstyle + PMD + SpotBugs
 mvn -B -ntp -Pquality-gate clean verify
 ```
 
-После успешной сборки:
-- JAR: `target\task-manager-quality-lab-1.0.0.jar`;
-- Surefire: `target\surefire-reports\`;
-- Failsafe: `target\failsafe-reports\`;
-- JaCoCo: `target\site\jacoco\index.html`.
+Отчёты после сборки:
 
-## Запуск приложения
+- `target/checkstyle-result.xml`, `target/reports/checkstyle.html`;
+- `target/pmd.xml`, `target/reports/pmd.html`;
+- `target/spotbugsXml.xml`;
+- `target/surefire-reports/`, `target/failsafe-reports/`;
+- `target/site/jacoco/index.html`.
 
-```powershell
-mvn spring-boot:run
-```
+Исходные и итоговые отчёты сохранены в `docs/reports/baseline/` и `docs/reports/final/`.
 
-Проверка:
+## Исправленные дефекты
 
-```powershell
-Invoke-RestMethod -Uri 'http://localhost:8080/api/tasks'
-$json = '{"title":"Проверка качества","description":"Пробный запрос","priority":"HIGH"}'
-$created = Invoke-RestMethod -Method Post `
-  -Uri 'http://localhost:8080/api/tasks' `
-  -ContentType 'application/json; charset=utf-8' `
-  -Body ([Text.Encoding]::UTF8.GetBytes($json))
-$created
-Invoke-RestMethod -Uri 'http://localhost:8080/api/tasks?priority=HIGH'
-```
+| Класс | Дефект | Исправление |
+|---|---|---|
+| `TaskPriorityParser` | Пустой `catch`, потеря исходной причины | `InvalidTaskPriorityException(rawValue, cause)` |
+| `TaskPriorityParser` | `toUpperCase()` без локали | `toUpperCase(Locale.ROOT)` |
+| `TaskPriorityParser` | Отсутствовал Javadoc типа | Добавлено описание класса и метода |
+| `TaskService` | Сравнение строк через `==` | Проверка `title == null || title.isBlank()` |
+| `TaskService` | `System.out.println` | Параметризованный `log.debug(...)` / `log.info(...)` |
+| `TaskService` | Возможный `NullPointerException` для `null` | Явная проверка `null` и пробелов |
+| `ApiExceptionHandler` | Потенциальный NPE при отсутствии `cause` | Безопасное извлечение типа причины |
 
-Неправильный приоритет должен возвращать HTTP 400, а неизвестный идентификатор задачи — HTTP 404. При первом запуске рабочие задачи хранятся в памяти и очищаются при перезапуске приложения.
+Цепочка причин: `InvalidTaskPriorityException -> IllegalArgumentException` сохраняется
+и проверяется тестом `TaskPriorityParserTest.wrapsOriginalParsingExceptionAsCause`.
 
-## Логи
+## REST API и коды ошибок
 
-Основной Logback-конфиг: `src/main/resources/logback-spring.xml`. Текущий журнал: `logs/task-manager.log`, архивы: `logs/archive/`. Настройки можно переопределить переменными окружения `LOG_DIR`, `APP_LOG_LEVEL`, `LOG_MAX_FILE_SIZE`.
+| Сценарий | Ответ |
+|---|---|
+| `GET /api/tasks` | 200, список задач |
+| `GET /api/tasks?priority=HIGH` | 200, фильтр по приоритету |
+| `GET /api/tasks?priority=URGENT` | 400, `InvalidTaskPriorityException` |
+| `GET /api/tasks/{id}` для неизвестного id | 404, `TaskNotFoundException` |
+| Некорректное тело запроса | 400 |
+| Непредвиденная ошибка | 500, безопасное сообщение без stack trace |
 
-Пример теста ротации в PowerShell (перед стартом приложения):
+## Логирование
+
+- `JulLoggingDemo` — изолированная демонстрация `java.util.logging`:
+  `java -cp target\classes by.edu.example.taskmanager.logging.JulLoggingDemo`.
+- Основное приложение использует SLF4J + Logback.
+- Конфигурация: `src/main/resources/logback-spring.xml`.
+- Текущий журнал: `logs/task-manager.log`.
+- Архивы: `logs/archive/task-manager.%d.%i.log.gz`.
+- Переменные окружения: `LOG_DIR`, `APP_LOG_LEVEL`, `LOG_MAX_FILE_SIZE`.
+- `RequestCorrelationFilter` кладёт `X-Request-Id` в MDC и очищает его в `finally`.
+
+Проверка ротации:
 
 ```powershell
 $env:LOG_DIR = 'logs-lab'
@@ -83,18 +89,23 @@ $env:APP_LOG_LEVEL = 'DEBUG'
 mvn spring-boot:run
 ```
 
-В другом окне PowerShell создайте серию запросов POST (см. пособие), затем проверьте `logs-lab\archive`. После демонстрации удалите переменные окружения командой `Remove-Item Env:LOG_DIR, Env:LOG_MAX_FILE_SIZE, Env:APP_LOG_LEVEL -ErrorAction SilentlyContinue`.
-
-Для сравнения JUL запустите после компиляции:
-
-```powershell
-java -cp target\classes by.edu.example.taskmanager.logging.JulLoggingDemo
-```
+Во втором окне создайте 300 задач POST-запросами; в `logs-lab/archive` появятся `.gz`-архивы.
+Примеры вывода и архивов сохранены в `docs/reports/evidence/`.
 
 ## CI
 
-В эталонном проекте находится `.github/workflows/quality.yml`. После публикации проекта в GitHub Workflow выполняется на `windows-latest`, устанавливает Temurin JDK 21 и запускает `mvn -B -ntp -Pquality-gate clean verify`. При нарушениях quality gate Job получает статус failure; диагностические отчёты загружаются даже при ошибке.
+Workflow: `.github/workflows/quality.yml`.
 
-## Важное замечание о проверке
+- запуск на `push` в `main` и `feature/**`, на `pull_request` в `main`, вручную;
+- `windows-latest`, Temurin JDK 21, Maven cache;
+- команда `mvn -B -ntp -Pquality-gate clean verify`;
+- артефакт `java-quality-reports` загружается даже при ошибке.
 
-Проект и инструкции подготовлены под Maven и JDK 21. В среде подготовки комплекта Maven не был установлен, поэтому здесь не выполнялся фактический `mvn clean verify`; перед раздачей группе преподавателю следует выполнить обе Maven-команды в своей Windows-среде и сверить фактические версии плагинов с локальным Maven Central.
+Ссылка на запуски:
+<https://github.com/denislinkevich11-netizen/task-manager-quality-lab/actions>
+
+## Документация
+
+- `docs/REPORT.md` — отчёт по лабораторной работе;
+- `docs/REPORT.docx` — оформленный отчёт для сдачи;
+- `docs/reports/` — исходные и итоговые отчёты анализаторов, логи и доказательства.

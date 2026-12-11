@@ -1,0 +1,14 @@
+﻿
+FullName                                                                                                    Length
+--------                                                                                                    ------
+C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\logs-lab\task-manager.log                           5052
+C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\logs-lab\archive\task-manager.2026-12-11.0.log.gz   1527
+C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\logs-lab\archive\task-manager.2026-12-11.1.log.gz   1017
+C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\logs-lab\archive\task-manager.2026-12-11.2.log.gz   1019
+C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\logs-lab\archive\task-manager.2026-12-11.3.log.gz   1032
+C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\logs-lab\archive\task-manager.2026-12-11.4.log.gz   1002
+C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\logs-lab\archive\task-manager.2026-12-11.5.log.gz   1028
+C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\logs-lab\archive\task-manager.2026-12-11.6.log.gz   1027
+C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\logs-lab\archive\task-manager.2026-12-11.7.log.gz   1018
+
+
