@@ -39,6 +39,7 @@ public class TaskService {
         String normalizedTitle = title.trim();
         String normalizedDescription = description == null ? "" : description.trim();
         TaskPriority effectivePriority = priority == null ? TaskPriority.NORMAL : priority;
+        System.out.println("debug: negative quality gate scenario");
         log.debug("Creating task; priority={}", effectivePriority);
         long id = nextId.incrementAndGet();
         Task task = new Task(
