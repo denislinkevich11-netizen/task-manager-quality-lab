@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="ru"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>CreateTaskRequest.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">Task Manager Quality Lab</a> &gt; <a href="index.source.html" class="el_package">by.edu.example.taskmanager.dto</a> &gt; <span class="el_source">CreateTaskRequest.java</span></div><h1>CreateTaskRequest.java</h1><pre class="source lang-java linenums">package by.edu.example.taskmanager.dto;
+
+import by.edu.example.taskmanager.model.TaskPriority;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+
+/**
+ * DTO запроса создания задачи. При отсутствии priority используется NORMAL.
+ *
+ * @param title название задачи
+ * @param description описание задачи
+ * @param priority приоритет задачи; null означает NORMAL
+ */
+<span class="fc" id="L14">public record CreateTaskRequest(</span>
+        @NotBlank(message = &quot;Название задачи не должно быть пустым&quot;)
+        @Size(max = 120, message = &quot;Название не должно превышать 120 символов&quot;)
+        String title,
+
+        @Size(max = 1000, message = &quot;Описание не должно превышать 1000 символов&quot;)
+        String description,
+
+        TaskPriority priority) {
+
+    /** Совместимый конструктор для запросов без явно заданного приоритета. */
+    public CreateTaskRequest(String title, String description) {
+<span class="fc" id="L26">        this(title, description, null);</span>
+<span class="fc" id="L27">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.15.202606040825</span></div></body></html>

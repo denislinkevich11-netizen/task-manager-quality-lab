@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: by.edu.example.taskmanager.web.TaskControllerIT
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.84 s -- in by.edu.example.taskmanager.web.TaskControllerIT

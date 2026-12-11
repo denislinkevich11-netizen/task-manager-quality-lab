@@ -31,9 +31,10 @@ public class ApiExceptionHandler {
 
     @ExceptionHandler(InvalidTaskPriorityException.class)
     public ResponseEntity<ApiError> handleInvalidPriority(InvalidTaskPriorityException exception) {
-        log.warn("Request rejected: unknown task priority");
+        log.warn("Request rejected: invalid priority value={}", exception.getSuppliedValue());
+        Throwable cause = exception.getCause();
         log.debug("Priority parsing cause type: {}",
-                exception.getCause().getClass().getSimpleName());
+                cause == null ? "unknown" : cause.getClass().getSimpleName());
         return error(HttpStatus.BAD_REQUEST, "Недопустимый приоритет задачи");
     }
 
