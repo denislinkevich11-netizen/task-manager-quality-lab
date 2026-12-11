@@ -1,0 +1,58 @@
+name: Java Quality Gate
+
+on:
+  push:
+    branches:
+      - main
+      - "feature/**"
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Tests and static analysis (Windows / Java 21)
+    runs-on: windows-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v7
+
+      - name: Set up Java 21 and Maven cache
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Show tool versions
+        shell: pwsh
+        run: |
+          java -version
+          mvn -version
+
+      - name: Run unit tests, integration tests and quality gate
+        shell: pwsh
+        run: mvn -B -ntp -Pquality-gate clean verify
+
+      - name: Upload quality and test reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: java-quality-reports
+          if-no-files-found: warn
+          path: |
+            target/checkstyle-result.xml
+            target/pmd.xml
+            target/spotbugsXml.xml
+            target/reports/
+            target/site/
+            target/surefire-reports/
+            target/failsafe-reports/
