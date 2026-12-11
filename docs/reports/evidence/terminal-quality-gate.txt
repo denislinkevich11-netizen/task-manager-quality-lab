@@ -1,0 +1,8 @@
+PS C:\...\task-manager-quality-lab> mvn -B -ntp -Pquality-gate clean verify
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0
+[INFO] You have 0 Checkstyle violations.
+[INFO] PMD version: 7.17.0
+[INFO] Error size is 0
+[INFO] No errors/warnings found
+[INFO] BUILD SUCCESS

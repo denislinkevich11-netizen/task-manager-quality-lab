@@ -1,0 +1,14 @@
+PS C:\...\task-manager-quality-lab> Get-ChildItem logs-lab\archive
+
+    Directory: C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\logs-lab\archive
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          11.12.2026    22:33           1527 task-manager.2026-12-11.0.log.gz
+-a---          11.12.2026    22:33           1017 task-manager.2026-12-11.1.log.gz
+-a---          11.12.2026    22:33           1019 task-manager.2026-12-11.2.log.gz
+-a---          11.12.2026    22:33           1032 task-manager.2026-12-11.3.log.gz
+-a---          11.12.2026    22:33           1002 task-manager.2026-12-11.4.log.gz
+-a---          11.12.2026    22:33           1028 task-manager.2026-12-11.5.log.gz
+-a---          11.12.2026    22:33           1027 task-manager.2026-12-11.6.log.gz
+-a---          11.12.2026    22:33           1018 task-manager.2026-12-11.7.log.gz

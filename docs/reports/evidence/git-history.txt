@@ -1,0 +1,10 @@
+PS C:\...\task-manager-quality-lab> git log --oneline --decorate --graph -10
+* 5fb1c12 (HEAD -> main, origin/main) docs: track baseline/final logs and CI evidence as lab artifacts
+* 182320c docs: add formatted Word report for submission
+* 60e7d22 docs: record CI green and negative gate evidence in report
+* ece95d8 docs: add lab report, runtime evidence and final quality reports
+* a5fa138 fix: repair string comparison, blank validation, priority parsing and logging defects
+* 9a05d25 chore: initial student starter state with intentional defects
+| * de4aa53 (origin/feature/negative-gate-test) revert: remove negative gate defect and restore green quality gate
+| * c7cf1b8 test: negative quality gate scenario with System.out.println
+|/

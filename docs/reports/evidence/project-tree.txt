@@ -1,0 +1,36 @@
+task-manager-quality-lab
+|-- .github
+|   `-- workflows
+|       `-- quality.yml
+|-- config
+|   |-- checkstyle
+|   |   `-- checkstyle.xml
+|   `-- pmd
+|       `-- ruleset.xml
+|-- docs
+|   |-- REPORT.docx
+|   |-- REPORT.md
+|   `-- reports
+|       |-- baseline
+|       |-- final
+|       `-- evidence
+|-- src
+|   |-- main
+|   |   |-- java
+|   |   |   `-- by/edu/example/taskmanager
+|   |   |       |-- dto
+|   |   |       |-- exception
+|   |   |       |-- logging
+|   |   |       |-- model
+|   |   |       |-- service
+|   |   |       |-- web
+|   |   |       `-- TaskManagerApplication.java
+|   |   `-- resources
+|   |       |-- application.properties
+|   |       `-- logback-spring.xml
+|   `-- test
+|       `-- java/...
+|-- .gitignore
+|-- pom.xml
+|-- README.md
+`-- STARTER_DEFECTS.md

@@ -1,0 +1,9 @@
+PS C:\...\task-manager-quality-lab> java -cp target\classes by.edu.example.taskmanager.logging.JulLoggingDemo
+дек. 11, 2026 10:34:30 PM by.edu.example.taskmanager.logging.JulLoggingDemo main
+INFO: JUL: application started
+дек. 11, 2026 10:34:30 PM by.edu.example.taskmanager.logging.JulLoggingDemo main
+WARNING: JUL: demonstration warning
+дек. 11, 2026 10:34:30 PM by.edu.example.taskmanager.logging.JulLoggingDemo main
+SEVERE: JUL: exception example
+java.lang.IllegalStateException: demo
+    at by.edu.example.taskmanager.logging.JulLoggingDemo.main(JulLoggingDemo.java:27)

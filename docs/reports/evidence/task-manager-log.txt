@@ -1,0 +1,10 @@
+2026-12-11 22:33:00.973 INFO  [main] [requestId=none] b.e.e.t.TaskManagerApplication - Starting TaskManagerApplication using Java 21.0.13.1
+2026-12-11 22:33:03.401 INFO  [main] [requestId=none] b.e.e.t.TaskManagerApplication - Started TaskManagerApplication in 3.28 seconds
+2026-12-11 22:33:15.076 INFO  [http-nio-8080-exec-4] [requestId=demo-req-create] b.e.e.t.service.TaskService - Task created: id=1, priority=HIGH
+2026-12-11 22:33:15.243 WARN  [http-nio-8080-exec-6] [requestId=demo-req-400] b.e.e.t.web.ApiExceptionHandler - Request rejected: invalid priority value=URGENT
+2026-12-11 22:33:15.304 WARN  [http-nio-8080-exec-7] [requestId=d5931f02] b.e.e.t.web.ApiExceptionHandler - Task not found: id=999999
+2026-12-11 22:34:01.723 DEBUG [http-nio-8080-exec-7] [requestId=3b970392] b.e.e.t.service.TaskService - Creating task; priority=LOW
+2026-12-11 22:34:01.723 INFO  [http-nio-8080-exec-7] [requestId=3b970392] b.e.e.t.service.TaskService - Task created: id=305, priority=LOW
+2026-12-11 22:34:01.735 WARN  [http-nio-8080-exec-8] [requestId=rotation-demo-400] b.e.e.t.web.ApiExceptionHandler - Request rejected: invalid priority value=URGENT
+2026-12-11 22:34:01.736 DEBUG [http-nio-8080-exec-8] [requestId=rotation-demo-400] b.e.e.t.web.ApiExceptionHandler - Priority parsing cause type: IllegalArgumentException
+2026-12-11 22:34:10.241 DEBUG [http-nio-8080-exec-10] [requestId=43a23bc9] b.e.e.t.service.TaskService - Loading all tasks; count=305

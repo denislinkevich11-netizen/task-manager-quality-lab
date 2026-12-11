@@ -1,0 +1,13 @@
+PS C:\...\task-manager-quality-lab> mvn -B -ntp clean test
+[INFO] Tests run: 11, Failures: 2, Errors: 0, Skipped: 0
+[ERROR] TaskPriorityParserTest.wrapsOriginalParsingExceptionAsCause:29
+        Expected InvalidTaskPriorityException to be thrown, but nothing was thrown.
+[ERROR] TaskServiceTest.createRejectsNullOrBlankTitle:46
+        Unexpected exception type thrown: NullPointerException
+[INFO] BUILD FAILURE
+
+PS C:\...\task-manager-quality-lab> mvn -B -ntp -DskipTests clean compile checkstyle:checkstyle `
+>>   pmd:pmd spotbugs:spotbugs
+[ERROR] TaskPriorityParser.java:7:1: Пропущен Javadoc комментарий для 'TaskPriorityParser'. [MissingJavadocType]
+[INFO] There is 1 error reported by Checkstyle 14.4.0
+[INFO] BUILD SUCCESS

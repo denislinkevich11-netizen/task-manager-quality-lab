@@ -1,0 +1,7 @@
+PS C:\...\task-manager-quality-lab> mvn -Dtest=TaskPriorityParserTest test
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+
+PS C:\...\task-manager-quality-lab> mvn -Dtest=TaskServiceTest test
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS

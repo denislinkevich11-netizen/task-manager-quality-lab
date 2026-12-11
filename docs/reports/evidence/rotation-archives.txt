@@ -1,0 +1,9 @@
+Архив	Размер, байт
+task-manager.2026-12-11.0.log.gz	1527
+task-manager.2026-12-11.1.log.gz	1017
+task-manager.2026-12-11.2.log.gz	1019
+task-manager.2026-12-11.3.log.gz	1032
+task-manager.2026-12-11.4.log.gz	1002
+task-manager.2026-12-11.5.log.gz	1028
+task-manager.2026-12-11.6.log.gz	1027
+task-manager.2026-12-11.7.log.gz	1018
