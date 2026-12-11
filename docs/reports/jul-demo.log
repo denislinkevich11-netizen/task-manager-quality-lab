@@ -1,0 +1,15 @@
+﻿java.exe : дек. 11, 2026 10:34:30 PM by.edu.example.taskmanager.logging.JulLoggingDemo main
+At line:1 char:146
++ ... ality-lab"; & "$env:JAVA_HOME\bin\java.exe" -cp target\classes by.edu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (дек. 11, 2026 1...oggingDemo main:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO: JUL: application started
+дек. 11, 2026 10:34:30 PM by.edu.example.taskmanager.logging.JulLoggingDemo main
+WARNING: JUL: demonstration warning
+дек. 11, 2026 10:34:30 PM by.edu.example.taskmanager.logging.JulLoggingDemo main
+SEVERE: JUL: exception example
+java.lang.IllegalStateException: demo
+	at by.edu.example.taskmanager.logging.JulLoggingDemo.main(JulLoggingDemo.java:27)
+

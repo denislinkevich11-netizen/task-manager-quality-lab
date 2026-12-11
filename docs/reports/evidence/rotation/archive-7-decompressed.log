@@ -1,0 +1,75 @@
+﻿2026-12-11 22:33:53.678 INFO  [http-nio-8080-exec-4] [requestId=4dace759] b.e.e.t.service.TaskService - Task created: id=252, priority=NORMAL
+2026-12-11 22:33:53.686 DEBUG [http-nio-8080-exec-5] [requestId=a6fca0d6] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.687 INFO  [http-nio-8080-exec-5] [requestId=a6fca0d6] b.e.e.t.service.TaskService - Task created: id=253, priority=NORMAL
+2026-12-11 22:33:53.693 DEBUG [http-nio-8080-exec-6] [requestId=b7f7bcdf] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.694 INFO  [http-nio-8080-exec-6] [requestId=b7f7bcdf] b.e.e.t.service.TaskService - Task created: id=254, priority=NORMAL
+2026-12-11 22:33:53.702 DEBUG [http-nio-8080-exec-7] [requestId=0f49fec5] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.702 INFO  [http-nio-8080-exec-7] [requestId=0f49fec5] b.e.e.t.service.TaskService - Task created: id=255, priority=NORMAL
+2026-12-11 22:33:53.711 DEBUG [http-nio-8080-exec-8] [requestId=eea7fecb] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.711 INFO  [http-nio-8080-exec-8] [requestId=eea7fecb] b.e.e.t.service.TaskService - Task created: id=256, priority=NORMAL
+2026-12-11 22:33:53.719 DEBUG [http-nio-8080-exec-10] [requestId=71037918] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.719 INFO  [http-nio-8080-exec-10] [requestId=71037918] b.e.e.t.service.TaskService - Task created: id=257, priority=NORMAL
+2026-12-11 22:33:53.725 DEBUG [http-nio-8080-exec-9] [requestId=8ce38b9a] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.725 INFO  [http-nio-8080-exec-9] [requestId=8ce38b9a] b.e.e.t.service.TaskService - Task created: id=258, priority=NORMAL
+2026-12-11 22:33:53.730 DEBUG [http-nio-8080-exec-1] [requestId=2fd816a7] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.730 INFO  [http-nio-8080-exec-1] [requestId=2fd816a7] b.e.e.t.service.TaskService - Task created: id=259, priority=NORMAL
+2026-12-11 22:33:53.735 DEBUG [http-nio-8080-exec-2] [requestId=fb33f3e7] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.735 INFO  [http-nio-8080-exec-2] [requestId=fb33f3e7] b.e.e.t.service.TaskService - Task created: id=260, priority=NORMAL
+2026-12-11 22:33:53.739 DEBUG [http-nio-8080-exec-3] [requestId=db3a32c5] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.739 INFO  [http-nio-8080-exec-3] [requestId=db3a32c5] b.e.e.t.service.TaskService - Task created: id=261, priority=NORMAL
+2026-12-11 22:33:53.745 DEBUG [http-nio-8080-exec-4] [requestId=e44ba57e] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.745 INFO  [http-nio-8080-exec-4] [requestId=e44ba57e] b.e.e.t.service.TaskService - Task created: id=262, priority=NORMAL
+2026-12-11 22:33:53.749 DEBUG [http-nio-8080-exec-5] [requestId=cbd9205f] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.749 INFO  [http-nio-8080-exec-5] [requestId=cbd9205f] b.e.e.t.service.TaskService - Task created: id=263, priority=NORMAL
+2026-12-11 22:33:53.755 DEBUG [http-nio-8080-exec-6] [requestId=a6960af2] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.755 INFO  [http-nio-8080-exec-6] [requestId=a6960af2] b.e.e.t.service.TaskService - Task created: id=264, priority=NORMAL
+2026-12-11 22:33:53.758 DEBUG [http-nio-8080-exec-7] [requestId=46079f1f] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.759 INFO  [http-nio-8080-exec-7] [requestId=46079f1f] b.e.e.t.service.TaskService - Task created: id=265, priority=NORMAL
+2026-12-11 22:33:53.763 DEBUG [http-nio-8080-exec-8] [requestId=7da63bd7] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.763 INFO  [http-nio-8080-exec-8] [requestId=7da63bd7] b.e.e.t.service.TaskService - Task created: id=266, priority=NORMAL
+2026-12-11 22:33:53.768 DEBUG [http-nio-8080-exec-10] [requestId=bfcc52fa] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.768 INFO  [http-nio-8080-exec-10] [requestId=bfcc52fa] b.e.e.t.service.TaskService - Task created: id=267, priority=NORMAL
+2026-12-11 22:33:53.773 DEBUG [http-nio-8080-exec-9] [requestId=668587d5] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.773 INFO  [http-nio-8080-exec-9] [requestId=668587d5] b.e.e.t.service.TaskService - Task created: id=268, priority=NORMAL
+2026-12-11 22:33:53.777 DEBUG [http-nio-8080-exec-1] [requestId=dd8e3d24] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.778 INFO  [http-nio-8080-exec-1] [requestId=dd8e3d24] b.e.e.t.service.TaskService - Task created: id=269, priority=NORMAL
+2026-12-11 22:33:53.783 DEBUG [http-nio-8080-exec-2] [requestId=dfb960ce] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.783 INFO  [http-nio-8080-exec-2] [requestId=dfb960ce] b.e.e.t.service.TaskService - Task created: id=270, priority=NORMAL
+2026-12-11 22:33:53.788 DEBUG [http-nio-8080-exec-3] [requestId=0469ec8e] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.788 INFO  [http-nio-8080-exec-3] [requestId=0469ec8e] b.e.e.t.service.TaskService - Task created: id=271, priority=NORMAL
+2026-12-11 22:33:53.794 DEBUG [http-nio-8080-exec-4] [requestId=553730b6] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.794 INFO  [http-nio-8080-exec-4] [requestId=553730b6] b.e.e.t.service.TaskService - Task created: id=272, priority=NORMAL
+2026-12-11 22:33:53.798 DEBUG [http-nio-8080-exec-5] [requestId=6c796d7c] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.798 INFO  [http-nio-8080-exec-5] [requestId=6c796d7c] b.e.e.t.service.TaskService - Task created: id=273, priority=NORMAL
+2026-12-11 22:33:53.802 DEBUG [http-nio-8080-exec-6] [requestId=d858ad1c] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.803 INFO  [http-nio-8080-exec-6] [requestId=d858ad1c] b.e.e.t.service.TaskService - Task created: id=274, priority=NORMAL
+2026-12-11 22:33:53.806 DEBUG [http-nio-8080-exec-7] [requestId=08c546eb] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.806 INFO  [http-nio-8080-exec-7] [requestId=08c546eb] b.e.e.t.service.TaskService - Task created: id=275, priority=NORMAL
+2026-12-11 22:33:53.809 DEBUG [http-nio-8080-exec-8] [requestId=62aeddea] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.809 INFO  [http-nio-8080-exec-8] [requestId=62aeddea] b.e.e.t.service.TaskService - Task created: id=276, priority=NORMAL
+2026-12-11 22:33:53.812 DEBUG [http-nio-8080-exec-10] [requestId=68a082e9] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.812 INFO  [http-nio-8080-exec-10] [requestId=68a082e9] b.e.e.t.service.TaskService - Task created: id=277, priority=NORMAL
+2026-12-11 22:33:53.816 DEBUG [http-nio-8080-exec-9] [requestId=74ca7c41] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.816 INFO  [http-nio-8080-exec-9] [requestId=74ca7c41] b.e.e.t.service.TaskService - Task created: id=278, priority=NORMAL
+2026-12-11 22:33:53.820 DEBUG [http-nio-8080-exec-1] [requestId=d10b6a7a] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.820 INFO  [http-nio-8080-exec-1] [requestId=d10b6a7a] b.e.e.t.service.TaskService - Task created: id=279, priority=NORMAL
+2026-12-11 22:33:53.825 DEBUG [http-nio-8080-exec-2] [requestId=425ca544] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.825 INFO  [http-nio-8080-exec-2] [requestId=425ca544] b.e.e.t.service.TaskService - Task created: id=280, priority=NORMAL
+2026-12-11 22:33:53.829 DEBUG [http-nio-8080-exec-3] [requestId=c633003c] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.829 INFO  [http-nio-8080-exec-3] [requestId=c633003c] b.e.e.t.service.TaskService - Task created: id=281, priority=NORMAL
+2026-12-11 22:33:53.836 DEBUG [http-nio-8080-exec-4] [requestId=3f8640ea] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.836 INFO  [http-nio-8080-exec-4] [requestId=3f8640ea] b.e.e.t.service.TaskService - Task created: id=282, priority=NORMAL
+2026-12-11 22:33:53.842 DEBUG [http-nio-8080-exec-5] [requestId=81253c08] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.842 INFO  [http-nio-8080-exec-5] [requestId=81253c08] b.e.e.t.service.TaskService - Task created: id=283, priority=NORMAL
+2026-12-11 22:33:53.847 DEBUG [http-nio-8080-exec-6] [requestId=fb408be2] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.847 INFO  [http-nio-8080-exec-6] [requestId=fb408be2] b.e.e.t.service.TaskService - Task created: id=284, priority=NORMAL
+2026-12-11 22:33:53.851 DEBUG [http-nio-8080-exec-7] [requestId=0ccebd61] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.851 INFO  [http-nio-8080-exec-7] [requestId=0ccebd61] b.e.e.t.service.TaskService - Task created: id=285, priority=NORMAL
+2026-12-11 22:33:53.856 DEBUG [http-nio-8080-exec-8] [requestId=7d5a83df] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.857 INFO  [http-nio-8080-exec-8] [requestId=7d5a83df] b.e.e.t.service.TaskService - Task created: id=286, priority=NORMAL
+2026-12-11 22:33:53.862 DEBUG [http-nio-8080-exec-10] [requestId=8b94b7bc] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.862 INFO  [http-nio-8080-exec-10] [requestId=8b94b7bc] b.e.e.t.service.TaskService - Task created: id=287, priority=NORMAL
+2026-12-11 22:33:53.866 DEBUG [http-nio-8080-exec-9] [requestId=396c540b] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+2026-12-11 22:33:53.866 INFO  [http-nio-8080-exec-9] [requestId=396c540b] b.e.e.t.service.TaskService - Task created: id=288, priority=NORMAL
+2026-12-11 22:33:53.871 DEBUG [http-nio-8080-exec-1] [requestId=85420496] b.e.e.t.service.TaskService - Creating task; priority=NORMAL
+

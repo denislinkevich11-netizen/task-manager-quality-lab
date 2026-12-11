@@ -1,0 +1,4 @@
+﻿2026-12-11 22:33:00.973 INFO  [main] [requestId=none] b.e.e.t.TaskManagerApplication - Starting TaskManagerApplication using Java 21.0.13.1 with PID 13172 (C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\target\classes started by Денис Андреевич in C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab)
+2026-12-11 22:33:15.076 INFO  [http-nio-8080-exec-4] [requestId=demo-req-create] b.e.e.t.service.TaskService - Task created: id=1, priority=HIGH
+2026-12-11 22:33:15.243 WARN  [http-nio-8080-exec-6] [requestId=demo-req-400] b.e.e.t.web.ApiExceptionHandler - Request rejected: invalid priority value=URGENT
+2026-12-11 22:33:15.304 WARN  [http-nio-8080-exec-7] [requestId=d5931f02] b.e.e.t.web.ApiExceptionHandler - Task not found: id=999999

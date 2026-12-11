@@ -1,0 +1,20 @@
+﻿=== 1. GET /api/tasks ===
+HTTP 200; X-Request-Id=2a9108f2
+[]
+
+=== 2. POST /api/tasks (Cyrillic UTF-8) ===
+Created: id=1; title=Проверка качества; priority=HIGH
+
+=== 3. GET /api/tasks?priority=HIGH ===
+Count=1; titles=Проверка качества
+
+=== 4. GET /api/tasks?priority=URGENT (expect 400, X-Request-Id demo-req-400) ===
+HTTP 400; X-Request-Id=demo-req-400
+{"timestamp":"2026-12-11T19:33:15.245085100Z","status":400,"error":"Bad Request","message":"Недопустимый приоритет задачи"}
+
+=== 5. GET /api/tasks/999999 (expect 404) ===
+HTTP 404; X-Request-Id=d5931f02
+{"timestamp":"2026-12-11T19:33:15.305390900Z","status":404,"error":"Not Found","message":"Задача с идентификатором 999999 не найдена"}
+
+=== 6. Next independent GET (MDC must not keep demo-req-400) ===
+HTTP 200; X-Request-Id=eaf6b4d2

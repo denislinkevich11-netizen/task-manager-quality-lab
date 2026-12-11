@@ -1,0 +1,48 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------< by.edu.example:task-manager-quality-lab >---------------
+[INFO] Building Task Manager Quality Lab 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.1:clean (default-clean) @ task-manager-quality-lab ---
+[INFO] Deleting C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\target
+[INFO] 
+[INFO] --- jacoco:0.8.15:prepare-agent (default) @ task-manager-quality-lab ---
+[INFO] argLine set to "-javaagent:C:\\Users\\Денис Андреевич\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.15\\org.jacoco.agent-0.8.15-runtime.jar=destfile=C:\\Users\\Денис Андреевич\\Desktop\\task-manager-quality-lab\\target\\jacoco.exec"
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ task-manager-quality-lab ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ task-manager-quality-lab ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 18 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- checkstyle:3.6.0:checkstyle (default-cli) @ task-manager-quality-lab ---
+[WARNING]  Parameter 'inputEncoding' (user property 'encoding') is read-only, must not be used in configuration
+[WARNING] Unable to find a URL to the parent project. The parent menu will NOT be added.
+[INFO] Rendering content with org.apache.maven.skins:maven-fluido-skin:jar:2.0.0-M9 skin
+[INFO] Начинаем проверку...
+[ERROR] C:\Users\Денис Андреевич\Desktop\task-manager-quality-lab\src\main\java\by\edu\example\taskmanager\service\TaskPriorityParser.java:7:1: Пропущен Javadoc комментарий для 'TaskPriorityParser'. [MissingJavadocType]
+Проверка завершена.
+[INFO] There is 1 error reported by Checkstyle 14.4.0 with config/checkstyle/checkstyle.xml ruleset.
+[WARNING] Unable to locate Source XRef to link to -- DISABLED
+[WARNING] Unable to locate Test Source XRef to link to -- DISABLED
+[INFO] 
+[INFO] --- pmd:3.28.0:pmd (default-cli) @ task-manager-quality-lab ---
+[WARNING] Unable to locate Source XRef to link to -- DISABLED
+[WARNING] Unable to locate Source XRef to link to -- DISABLED
+[INFO] PMD version: 7.17.0
+[WARNING] Unable to find a URL to the parent project. The parent menu will NOT be added.
+[INFO] Rendering content with org.apache.maven.skins:maven-fluido-skin:jar:2.0.0-M9 skin
+[INFO] 
+[INFO] --- spotbugs:4.10.5.0:spotbugs (default-cli) @ task-manager-quality-lab ---
+[INFO] Done SpotBugs Analysis....
+[INFO] Skipping com.github.spotbugs:spotbugs-maven-plugin:4.10.5.0:spotbugs report goal
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  37.364 s
+[INFO] Finished at: 2026-12-11T22:31:03+03:00
+[INFO] ------------------------------------------------------------------------

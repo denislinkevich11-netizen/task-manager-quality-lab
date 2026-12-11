@@ -2,6 +2,8 @@ target/
 logs/
 logs-*/
 *.log
+# Logs kept as lab evidence are tracked explicitly.
+!docs/reports/**/*.log
 .idea/
 .vscode/
 *.iml
